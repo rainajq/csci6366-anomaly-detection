@@ -8,7 +8,7 @@ Our project will be focused on unsupervised anomaly detection using convolutiona
 | Name | GitHub username |
 |:--|:--|
 | Raina Jacob | @rainajq |
-| The Ming Sze Valerie | @ |
+| The Ming Sze Valerie | @theval0101 |
 
 ## Dataset
 We will use the [Fashion-MNIST dataset](https://github.com/zalandoresearch/fashion-mnist), which contains 70,000 grayscale images across 10 clothing categories.
